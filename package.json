@@ -1,0 +1,13 @@
+{
+  "name": "boxlint",
+  "description": "Analyze page element layout as JSON",
+  "version": "0.0.1",
+  "type": "module",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "gunshi": "^0.29.3",
+    "playwright": "^1.58.2",
+    "typescript": "^5.9.3"
+  }
+}

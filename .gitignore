@@ -1,0 +1,7 @@
+.idea
+.vscode
+
+.claude
+.agents
+
+node_modules/
